@@ -2,9 +2,12 @@
 
 All notable changes to `spatie-laravel-package-tools` will be documented in this file.
 
-## Unreleased
+## 0.1.9 - 2026-12-16
 
 - Allow database macros 0.4, so applications on Laravel Rust 0.4 no longer compile two versions of them.
+- Retain Laravel Rust 0.3 support and test 0.4 explicitly.
+- Update dependencies.
+- Thanks to Mohamed Elkmeshi (@MElkmeshi) for Laravel Rust 0.4 support.
 
 ## 0.1.8 - 2026-12-09
 
